@@ -1,0 +1,8 @@
+scenario,shock_applied,unhedged_dmargin_bbl,hedged_0.30x_dmargin_bbl,naive_1.00x_dmargin_bbl,butane_pct_before,butane_pct_after,shadow_rvp_before,shadow_rvp_after,key_driver
+Crude Sell-Off (Summer),WTI -$15/bbl; RBOB -$15/bbl (crack steady),0.8247,0.8247,0.8247,6.3,6.3,1.1265,1.1265,Slight net-short flat-price exposure from RBOB-indexed feedstocks; crack hedge = $0 offset
+Crack Compression (Summer),RBOB -$8/bbl; WTI flat (crack -$8/bbl),-1.8161,0.5839,6.1839,6.3,6.3,1.1265,1.1265,Core margin compression; 0.30x hedge slightly over-offsets summer (~0.23x RBOB delta)
+Crack Compression (Winter),RBOB -$8/bbl; WTI flat (crack -$8/bbl),-2.7774,-0.3774,5.2226,16.1,16.1,1.2991,1.2991,Higher winter crack delta (~0.35x); 0.30x hedge covers most downside
+RVP Spec Switchover,RVP cap 13.80 -> 7.80 PSI (flat prices),-7.3134,-7.3134,-7.3134,16.1,6.3,1.2991,1.1265,Butane blend cut + Alkylate/Naphtha shift; paper crack hedge gives $0 protection
+USGC Outage / Basis Squeeze,Adverse local basis -$4.00/bbl vs NYMEX RB=F,-4.0,-4.0,-4.0,6.3,6.3,1.1265,1.1265,Pure physical location/blendstock basis bleed surviving NYMEX paper hedge
+Butane Squeeze (Summer),Butane $44.89 -> $98.35/bbl (0.95x RBOB),-3.3661,-3.3661,-3.3661,6.3,6.3,1.1265,0.319,Blending economics compressed; LP re-optimizes
+Butane Squeeze (Winter),Butane $44.89 -> $98.35/bbl (0.95x RBOB),-8.6085,-8.6085,-8.6085,16.1,16.1,1.2991,0.3679,Winter butane exposure larger; paper crack hedge does not hedge NGL tightness
