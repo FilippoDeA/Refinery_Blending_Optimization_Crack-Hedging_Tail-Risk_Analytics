@@ -1,0 +1,56 @@
+{
+  "exported_at_utc": "2027-01-01T14:06:08.166962+00:00",
+  "flowsheet_file": "Blending_model.dwxmz",
+  "rvp_method": "Raoult ideal mole-fraction avg of DWSIM GetVaporPressure(310.95 K) converted to PSI",
+  "ron_method": "Piecewise PIONA carbon-number molar weighting",
+  "components": [
+    "Naphtha",
+    "Reformate",
+    "Alkylate",
+    "Butane"
+  ],
+  "rvp_psi": [
+    8.5248,
+    0.8081,
+    1.6895,
+    51.8255
+  ],
+  "rvp_index_1_25": [
+    14.566501,
+    0.766181,
+    1.926184,
+    139.052684
+  ],
+  "ron_specs": [
+    37.2,
+    114.1,
+    88.2,
+    93.0
+  ],
+  "inventories_bbl": [
+    80000.0,
+    40000.0,
+    70000.0,
+    20000.0
+  ],
+  "batch_size_bbl": 100000.0,
+  "target_ron_min": 87.0,
+  "fallback_flags": {
+    "Naphtha": {
+      "rvp_fallback": false,
+      "ron_fallback": false
+    },
+    "Reformate": {
+      "rvp_fallback": false,
+      "ron_fallback": false
+    },
+    "Alkylate": {
+      "rvp_fallback": false,
+      "ron_fallback": false
+    },
+    "Butane": {
+      "rvp_fallback": false,
+      "ron_fallback": false
+    }
+  }
+}
